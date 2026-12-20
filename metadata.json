@@ -1,0 +1,6 @@
+{
+  "name": "Gambit",
+  "description": "Classic chess game featuring local pass-and-play multiplayer and a multi-level algorithmic chess AI opponent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
